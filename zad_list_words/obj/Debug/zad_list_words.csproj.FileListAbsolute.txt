@@ -1,0 +1,7 @@
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\bin\Debug\zad_list_words.exe.config
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\bin\Debug\zad_list_words.exe
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\bin\Debug\zad_list_words.pdb
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\obj\Debug\zad_list_words.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\obj\Debug\zad_list_words.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\obj\Debug\zad_list_words.exe
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_list_words\obj\Debug\zad_list_words.pdb

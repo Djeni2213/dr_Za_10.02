@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35E4D673-5801-4DCC-A220-7048F75BB704}|zad_list_words\\zad_list_words.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\zad_list_words\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E4D673-5801-4DCC-A220-7048F75BB704}|zad_list_words\\zad_list_words.csproj|solutionrelative:zad_list_words\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E51BD2-A404-46C8-9F26-75F26D8631E4}|zad_masiv_nums\\zad_masiv_nums.csproj|d:\\school\\djeni 10a\\programirane\\dr_03.02\\zad_masiv_nums\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E51BD2-A404-46C8-9F26-75F26D8631E4}|zad_masiv_nums\\zad_masiv_nums.csproj|solutionrelative:zad_masiv_nums\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\zad_list_words\\Program.cs",
+              "RelativeDocumentMoniker": "zad_list_words\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\zad_list_words\\Program.cs",
+              "RelativeToolTip": "zad_list_words\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:26:05.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\zad_masiv_nums\\Program.cs",
+              "RelativeDocumentMoniker": "zad_masiv_nums\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_03.02\\zad_masiv_nums\\Program.cs",
+              "RelativeToolTip": "zad_masiv_nums\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwDAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:25:56.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\bin\Debug\zad_masiv_nums.exe.config
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\bin\Debug\zad_masiv_nums.exe
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\bin\Debug\zad_masiv_nums.pdb
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\obj\Debug\zad_masiv_nums.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\obj\Debug\zad_masiv_nums.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\obj\Debug\zad_masiv_nums.exe
+D:\school\Djeni 10a\Programirane\dr_03.02\zad_masiv_nums\obj\Debug\zad_masiv_nums.pdb
