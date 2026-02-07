@@ -40,7 +40,7 @@ namespace zad_masiv_nums
 
                 Console.WriteLine();
 
-                Console.WriteLine("Now here is it sorted by desending:"); //!!!fix this sorting
+                Console.WriteLine("Now here is it sorted by desending:"); 
                 for (int i = 0; i < nums.Length - 1; i++)
                 {
                     int max = i;
